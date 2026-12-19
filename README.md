@@ -159,7 +159,7 @@ React-based applications, AI-powered features, GitHub analytics, API integration
 
 ---
 
-# 🏆 Hackathons & Certifications
+<h1>🏆 Hackathons & Certifications</h1><h2>🌱 Open Source Programs</h2><p>Open-source programs: <b>ASOC</b> and <b>OSCI</b>. Supporting documents:</p><ul><li><a href="./assets/ASOC_open_source.pdf">ASOC — Open Source</a></li><li><a href="./assets/OSCI_open_source.pdf">OSCI — Open Source</a></li></ul>
 
 ## 🚀 Hackathons
 
